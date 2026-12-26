@@ -1,3 +1,5 @@
+GitHub Repository: https://github.com/sardorbekdiyorbekovic/UrbanCart_Week3
+
 # Week 3 — Data Engineering with Apache Airflow · UrbanCart Retail
 
 **Deadline: Sunday 27 December 2026, 23:59 (Tashkent time).** Submit to the Telegram bot.
